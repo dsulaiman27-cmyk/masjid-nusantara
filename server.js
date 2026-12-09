@@ -89,6 +89,45 @@ app.get('/api/donasi', async (req, res) => {
 });
 
 // ============================================================
+// Root route (halaman utama)
+// ============================================================
+app.get('/', (req, res) => {
+  res.send(`
+    <!DOCTYPE html>
+    <html lang="id">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Aplikasi Masjid Nusantara</title>
+      <style>
+        body{font-family:system-ui,sans-serif;background:#f6f2e7;color:#152b24;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;margin:0}
+        .box{background:#fff;padding:40px;border-radius:20px;box-shadow:0 20px 60px rgba(7,59,45,.12);max-width:600px;text-align:center}
+        h1{color:#0b5d46;margin-bottom:16px}
+        p{line-height:1.6;color:#374151}
+        a{color:#0b5d46;text-decoration:none;font-weight:600}
+        a:hover{text-decoration:underline}
+        .api{margin-top:24px;font-size:.9rem;color:#6b7a73}
+        code{background:#f1f5f2;padding:2px 6px;border-radius:6px}
+      </style>
+    </head>
+    <body>
+      <div class="box">
+        <h1>🕌 Aplikasi Masjid Nusantara</h1>
+        <p>Backend API berjalan di Vercel + Supabase.</p>
+        <div class="api">
+          <p>Endpoint tersedia:</p>
+          <p><code>GET /api/health</code> — Cek status server</p>
+          <p><code>GET /api/jadwal-sholat</code> — Jadwal sholat</p>
+          <p><code>GET /api/donasi</code> — Data donasi</p>
+          <p><br><a href="/api/health">Cek Health →</a></p>
+        </div>
+      </div>
+    </body>
+    </html>
+  `);
+});
+
+// ============================================================
 // Static assets (untuk frontend lokal, kalau perlu)
 // ============================================================
 app.use('/assets', express.static('assets'));
