@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Aplikasi Amin">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f7a5b"/>
+      <stop offset="1" stop-color="#073b2d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1dc8f"/>
+      <stop offset="1" stop-color="#c9a227"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <path d="M32 12c-1.7 3.2-4.7 5.2-7.9 6.1v3.6c4.1-.6 7.8-2.3 10.9-4.9 3.1 2.6 6.8 4.3 10.9 4.9v-3.6c-3.2-.9-6.2-2.9-7.9-6.1l-3-1.8-3 1.8z" fill="url(#gold)"/>
+  <path d="M16 48V29.5c0-3.8 2.6-6.7 6-7.3V48h-6zm26 0V22.2c3.4.6 6 3.5 6 7.3V48h-6z" fill="#f8f5ec" opacity=".9"/>
+  <path d="M22 48V27c0-5.8 4.3-10.6 10-11.5C37.7 16.4 42 21.2 42 27v21H22z" fill="#f8f5ec"/>
+  <path d="M27.5 48V35.2c0-2.9 2-5.3 4.5-5.9 2.5.6 4.5 3 4.5 5.9V48h-9z" fill="url(#gold)"/>
+  <path d="M12 49.5h40v3.5H12z" fill="url(#gold)"/>
+  <circle cx="32" cy="37" r="1.6" fill="#0b5d46"/>
+</svg>

@@ -1,0 +1,68 @@
+<div class="top-strip">
+    <div class="container d-flex align-items-center justify-content-between gap-3">
+      <div class="d-flex align-items-center">
+        <span class="gold-dot"></span>
+        <span class="text-white-50">{{TANGGAL}}</span>
+        <span class="divider hide-sm"></span>
+        <span class="hide-sm d-none d-md-inline">{{HIJRI}} H</span>
+      </div>
+      <div class="d-flex align-items-center">
+        <a href="tel:{{PHONE_HREF}}" class="hide-sm d-none d-md-inline"><i class="bi bi-telephone me-1"></i>{{PHONE}}</a>
+        <span class="divider hide-sm"></span>
+        <a href="mailto:{{EMAIL}}" class="hide-sm d-none d-lg-inline"><i class="bi bi-envelope me-1"></i>{{EMAIL}}</a>
+        <span class="divider hide-sm"></span>
+        <a href="{{ADMIN_URL}}"><i class="bi bi-shield-lock me-1"></i>Area Pengurus</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="public-navbar sticky-top">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="brand-lockup navbar-brand p-0" href="{{BASE_URL}}">
+          <img src="{{LOGO_URL}}" alt="Logo {{MASJID_NAME}}">
+          <span>
+            <span class="brand-name d-block">{{MASJID_NAME}}</span>
+            <span class="brand-sub d-block">Aplikasi Amin</span>
+          </span>
+        </a>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#publicNav" aria-controls="publicNav" aria-expanded="false" aria-label="Buka navigasi">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="publicNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link {{ACTIVE_HOME}}" href="{{BASE_URL}}">Beranda</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle {{ACTIVE_IBADAH}}" href="#" role="button" data-bs-toggle="dropdown">Ibadah</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="{{JADWAL_URL}}"><i class="bi bi-clock me-2"></i>Jadwal Sholat</a></li>
+                <li><a class="dropdown-item" href="{{KIBLAT_URL}}"><i class="bi bi-compass me-2"></i>Arah Kiblat</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle {{ACTIVE_INFO}}" href="#" role="button" data-bs-toggle="dropdown">Informasi</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="{{KAJIAN_URL}}"><i class="bi bi-journal-bookmark me-2"></i>Kajian &amp; Agenda</a></li>
+                <li><a class="dropdown-item" href="{{PENGUMUMAN_URL}}"><i class="bi bi-megaphone me-2"></i>Pengumuman</a></li>
+                <li><a class="dropdown-item" href="{{TRANSPARANSI_URL}}"><i class="bi bi-graph-up-arrow me-2"></i>Transparansi Keuangan</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle {{ACTIVE_LAYANAN}}" href="#" role="button" data-bs-toggle="dropdown">Layanan</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="{{DONASI_URL}}"><i class="bi bi-heart me-2"></i>Donasi &amp; Transfer</a></li>
+                <li><a class="dropdown-item" href="{{ZISWAF_URL}}"><i class="bi bi-cash-stack me-2"></i>ZISWAF &amp; Zakat</a></li>
+                <li><a class="dropdown-item" href="{{KURBAN_URL}}"><i class="bi bi-piggy-bank me-2"></i>Program Kurban</a></li>
+                <li><a class="dropdown-item" href="{{LAYANAN_URL}}"><i class="bi bi-hands-helping me-2"></i>Layanan Jamaah</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link {{ACTIVE_ABOUT}}" href="{{TENTANG_URL}}">Tentang</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+            {{AUTH_ACTIONS}}
+            <a class="btn btn-gold btn-sm" href="{{DONASI_URL}}"><i class="bi bi-heart-fill me-1"></i>Donasi</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
